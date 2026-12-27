@@ -31,8 +31,8 @@ My main inspiration comes from the **Tree of Beginning** in *Pokémon: Lucario a
 
 Additional inspirations include:
 
-- **Avatar:** Bioluminescent vegetation and glowing natural environments.
-- **Shadow of the Colossus:** Environmental scale and massive distant creatures.
+- **Avatar:** glowing natural environment.
+- **Pokémon: Lucario and the mystery of Mew:** Environmental scale and Crystals.
 
 The color palette focuses on teal, cyan, blue, and purple, with nighttime lighting to emphasize the glowing elements.
 
@@ -201,9 +201,9 @@ The final rendering quality settings are listed in the optimization section abov
 
 ## Final Project Presentation
 
-**Video Presentation:** [Insert Video Link Here]
+**Video Presentation:** https://www.loom.com/share/e4b8f3c37d834486a284ac91952333fe - https://www.loom.com/share/c2f195475cc3453696e340771e777e10
 
-**Development Report:** [Insert Google Docs Link Here]
+**Development Report:** https://docs.google.com/document/d/1Of6i-ksEkE6_xkhbbYREo9dSRAPZa7xGQi5wENaVWFc/edit?usp=sharing
 
 ## Final Reflection
 
